@@ -48,7 +48,6 @@
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black" alt="Supabase" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </p>
 
@@ -61,6 +60,19 @@
   <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
 </p>
+
+---
+
+<h3 align="center">Recent Activity</h3>
+
+<!-- RECENT_ACTIVITY:START -->
+- 🔀 Merged PR [#13](https://github.com/LochanaBandara03/Vouch-AI/pull/13) in [LochanaBandara03/Vouch-AI](https://github.com/LochanaBandara03/Vouch-AI) *(Dec 24)*
+- 🔀 Opened PR [#13](https://github.com/LochanaBandara03/Vouch-AI/pull/13) in [LochanaBandara03/Vouch-AI](https://github.com/LochanaBandara03/Vouch-AI) *(Dec 24)*
+- 🔀 Merged PR [#12](https://github.com/LochanaBandara03/Vouch-AI/pull/12) in [LochanaBandara03/Vouch-AI](https://github.com/LochanaBandara03/Vouch-AI) *(Dec 24)*
+- 🔒 Pushed commits to a private repository *(Dec 23)*
+- 🔀 Opened PR [#12](https://github.com/LochanaBandara03/Vouch-AI/pull/12) in [LochanaBandara03/Vouch-AI](https://github.com/LochanaBandara03/Vouch-AI) *(Dec 24)*
+- 🔀 Merged PR [#11](https://github.com/LochanaBandara03/Vouch-AI/pull/11) in [LochanaBandara03/Vouch-AI](https://github.com/LochanaBandara03/Vouch-AI) *(Dec 24)*
+<!-- RECENT_ACTIVITY:END -->
 
 ---
 
