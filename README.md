@@ -63,19 +63,6 @@
 
 ---
 
-<h3 align="center">Recent Activity</h3>
-
-<!-- RECENT_ACTIVITY:START -->
-- 🔀 Merged PR [#13](https://github.com/LochanaBandara03/Vouch-AI/pull/13) in [LochanaBandara03/Vouch-AI](https://github.com/LochanaBandara03/Vouch-AI) *(Dec 24)*
-- 🔀 Opened PR [#13](https://github.com/LochanaBandara03/Vouch-AI/pull/13) in [LochanaBandara03/Vouch-AI](https://github.com/LochanaBandara03/Vouch-AI) *(Dec 24)*
-- 🔀 Merged PR [#12](https://github.com/LochanaBandara03/Vouch-AI/pull/12) in [LochanaBandara03/Vouch-AI](https://github.com/LochanaBandara03/Vouch-AI) *(Dec 24)*
-- 🔒 Pushed commits to a private repository *(Dec 23)*
-- 🔀 Opened PR [#12](https://github.com/LochanaBandara03/Vouch-AI/pull/12) in [LochanaBandara03/Vouch-AI](https://github.com/LochanaBandara03/Vouch-AI) *(Dec 24)*
-- 🔀 Merged PR [#11](https://github.com/LochanaBandara03/Vouch-AI/pull/11) in [LochanaBandara03/Vouch-AI](https://github.com/LochanaBandara03/Vouch-AI) *(Dec 24)*
-<!-- RECENT_ACTIVITY:END -->
-
----
-
 <h3 align="center">GitHub Stats</h3>
 
 <table align="center">
